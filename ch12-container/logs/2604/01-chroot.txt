@@ -1,0 +1,25 @@
+# #region make
+root:
+bin
+proc
+
+root/bin:
+busybox
+head
+ls
+mount
+ps
+sh
+umount
+# #endregion
+# #region chroot
+bin    boot  dev  etc   home  lib  lost+found
+media  mnt   opt  proc  root  run  sbin
+snap   srv   sys  tmp   usr   var
+bin
+proc
+# #endregion
+# #region leak
+PID   COMMAND
+    1 systemd
+# #endregion

@@ -1,0 +1,14 @@
+# #region run
+cat: /no-such-file: No such file or directory
+# #endregion
+# #region enoent
+openat(AT_FDCWD, "/no-such-file", O_RDONLY) = -1 
+ENOENT (No such file or directory)
+# #endregion
+# #region stdout
+cat: /no-such-file: No such file or directory
+0 out.txt
+# #endregion
+# #region stderr
+cat: /no-such-file: No such file or directory
+# #endregion

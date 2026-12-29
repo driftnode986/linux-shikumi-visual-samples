@@ -1,0 +1,38 @@
+# #region count
+2
+107
+# #endregion
+# #region list
+    PID STAT COMMAND
+      1 Ss   systemd
+      2 S    kthreadd
+      3 S    pool_workqueue_release
+      4 I<   kworker/R-rcu_g
+      5 I<   kworker/R-rcu_p
+# #endregion
+# #region states
+     52 I
+      4 R
+     52 S
+# #endregion
+# #region running
+R rcu_preempt
+R ps
+# #endregion
+# #region sleep
+    PID STAT COMMAND
+   1157 S    sleep
+   1158 S    sleep
+   1159 S    sleep
+# #endregion
+# #region again
+110
+     53 I
+      1 R
+     57 S
+# #endregion
+# #region cleanup
+# #endregion
+# #region after
+107
+# #endregion

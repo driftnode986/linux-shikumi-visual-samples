@@ -1,0 +1,23 @@
+# #region path
+/usr/local/sbin
+/usr/local/bin
+/usr/sbin
+/usr/bin
+/sbin
+/bin
+/usr/games
+/usr/local/games
+/snap/bin
+/usr/bin/ls
+# #endregion
+# #region missing
+bash: line 1: ls: command not found
+/
+# #endregion
+# #region cd
+cd is a shell builtin
+# #endregion
+# #region cd-child
+/etc
+/usr
+# #endregion

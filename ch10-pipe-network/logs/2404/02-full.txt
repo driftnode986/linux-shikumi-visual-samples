@@ -1,0 +1,21 @@
+# #region full
+wchar: 65536
+    PID STAT WCHAN            COMMAND
+  10422 S    pipe_write       dd
+# #endregion
+# #region release
+# #endregion
+# #region sigpipe
+y
+141 0
+# #endregion
+# #region fifo-make
+prw-rw-r-- 1 ubuntu ubuntu 0 Dec 30 02:23 pipe1
+# #endregion
+# #region fifo-write
+# #endregion
+# #region fifo-read
+HELLO
+# #endregion
+# #region cleanup
+# #endregion

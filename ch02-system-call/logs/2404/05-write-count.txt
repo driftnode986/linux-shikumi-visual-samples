@@ -1,0 +1,22 @@
+# #region small
+1000
+# #endregion
+# #region large
+1
+# #endregion
+# #region size
+-rw-rw-r-- 1 ubuntu ubuntu 1000 Dec 30 00:58 large.bin
+-rw-rw-r-- 1 ubuntu ubuntu 1000 Dec 30 00:58 small.bin
+# #endregion
+# #region time-small
+
+real	0m2.470s
+user	0m0.435s
+sys	0m2.028s
+# #endregion
+# #region time-large
+
+real	0m0.002s
+user	0m0.000s
+sys	0m0.002s
+# #endregion

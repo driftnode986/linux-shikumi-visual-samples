@@ -1,0 +1,18 @@
+# #region make
+    PID    PPID STAT   RSS COMMAND
+   1748    1746 S     6280 sleep 1000
+   1750    1748 S     6280 sleep 60
+# #endregion
+# #region zombie
+    PID    PPID STAT   RSS COMMAND
+   1748    1746 S     6280 sleep 1000
+   1750    1748 Z        0 [sleep] <defunct>
+# #endregion
+# #region kill9
+    PID    PPID STAT   RSS COMMAND
+   1748    1746 S     6280 sleep 1000
+   1750    1748 Z        0 [sleep] <defunct>
+# #endregion
+# #region parent
+    PID    PPID STAT   RSS COMMAND
+# #endregion

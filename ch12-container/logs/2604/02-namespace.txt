@@ -1,0 +1,26 @@
+# #region uts
+box
+linux-lab
+# #endregion
+# #region pid
+1
+    PID    PPID COMMAND
+      1       0 sh -c echo $$; ps -o pid,ppid,args
+      2       1 ps -o pid,ppid,args
+# #endregion
+# #region outside
+NSpid:	17729	1
+# #endregion
+# #region ns
+pid:[4026532283]
+pid:[4026531836]
+# #endregion
+# #region stop
+# #endregion
+/tmp/tmp.WZLkJ7A6jG: line 40: 17725 Killed                     sudo unshare --pid --fork --mount-proc sleep 1000
+# #region net
+lo UNKNOWN
+eth0 UP
+---
+lo DOWN
+# #endregion

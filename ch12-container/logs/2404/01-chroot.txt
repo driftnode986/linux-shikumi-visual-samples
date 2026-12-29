@@ -1,0 +1,30 @@
+# #region make
+root:
+bin
+proc
+
+root/bin:
+busybox
+head
+ls
+mount
+ps
+sh
+umount
+# #endregion
+# #region chroot
+bin    bin.usr-is-merged   boot
+dev    etc                 home
+lib    lib.usr-is-merged   lost+found
+media  mnt                 opt
+proc   root                run
+sbin   sbin.usr-is-merged  snap
+srv    sys                 tmp
+usr    var
+bin
+proc
+# #endregion
+# #region leak
+PID   COMMAND
+    1 systemd
+# #endregion

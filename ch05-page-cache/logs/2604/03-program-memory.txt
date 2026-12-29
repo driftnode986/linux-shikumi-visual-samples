@@ -1,0 +1,22 @@
+# #region before
+    total        used        free  buff/cache   available
+Mem: 1946         297        1615         107        1649
+Swap    0           0           0
+# #endregion
+# #region use
+    total        used        free  buff/cache   available
+Mem: 1946         874        1037         107        1071
+Swap    0           0           0
+# #endregion
+# #region after
+    total        used        free  buff/cache   available
+Mem: 1946         289        1622         107        1656
+Swap    0           0           0
+# #endregion
+# #region swap
+procs -----------memory---------- ---swap-- -----io---- -
+ r  b   swpd   free   buff  cache   si   so    bi    bo  
+ 0  0      0 1660780   4916 105288    0    0 19474  8906 
+ 0  0      0 1660700   4916 105352    0    0     0     0 
+ 0  0      0 1659040   4920 105348    0    0     4     0 
+# #endregion

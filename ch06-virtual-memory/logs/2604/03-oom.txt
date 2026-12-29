@@ -1,0 +1,12 @@
+# #region small
+0
+# #endregion
+# #region large
+oom-kill
+# #endregion
+# #region log
+Killed process 5678 (tail)
+anon-rss:49252kB
+# #endregion
+# #region cleanup
+# #endregion

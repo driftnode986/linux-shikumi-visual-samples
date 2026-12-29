@@ -1,0 +1,54 @@
+# #region make
+[Unit]
+Description=Restart test
+
+[Service]
+ExecStart=/usr/bin/sleep 1000
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+# #endregion
+# #region start
+active
+disabled
+# #endregion
+# #region enable
+enabled
+multi-user.target.wants/lab.service
+# #endregion
+# #region before
+MainPID=18668
+NRestarts=0
+# #endregion
+# #region kill
+MainPID=18677
+NRestarts=1
+# #endregion
+# #region log
+Started lab.service - Restart test.
+ Main process exited, code=killed, status=9/KILL
+ Failed with result 'signal'.
+ Scheduled restart job, restart counter is at 1.
+Started lab.service - Restart test.
+# #endregion
+# #region stop
+inactive
+# #endregion
+# #region edit
+/usr/bin/sleep 1000
+NeedDaemonReload=yes
+# #endregion
+# #region reload
+/usr/bin/sleep 2000
+# #endregion
+# #region loop
+NRestarts=5
+ActiveState=failed
+ Start request repeated too quickly.
+ Failed with result 'exit-code'.
+Failed to start lab.service - Restart test.
+# #endregion
+# #region cleanup
+inactive
+# #endregion

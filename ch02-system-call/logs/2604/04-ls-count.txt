@@ -1,0 +1,9 @@
+# #region total
+163
+# #endregion
+# #region names
+     11 close(
+     12 openat(
+     15 read(
+      1 write(
+# #endregion

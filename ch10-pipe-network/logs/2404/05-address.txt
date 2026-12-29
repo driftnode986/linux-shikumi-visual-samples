@@ -1,0 +1,7 @@
+# #region loopback
+failed: Connection refused
+# #endregion
+# #region any
+LISTEN 0.0.0.0:9000 users:(("nc",pid=16162,fd=3))
+HELLO
+# #endregion

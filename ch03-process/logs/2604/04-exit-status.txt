@@ -1,0 +1,6 @@
+# #region status
+/
+0
+ls: cannot access '/no-dir': No such file or directory
+2
+# #endregion

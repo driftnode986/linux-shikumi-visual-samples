@@ -1,0 +1,26 @@
+# #region uts
+box
+shikumi-lab2404
+# #endregion
+# #region pid
+1
+    PID    PPID COMMAND
+      1       0 sh -c echo $$; ps -o pid,ppid,args
+      2       1 ps -o pid,ppid,args
+# #endregion
+# #region outside
+NSpid:	17220	1
+# #endregion
+# #region ns
+pid:[4026532231]
+pid:[4026531836]
+# #endregion
+# #region stop
+unshare: sigprocmask unblock failed: Invalid argument
+# #endregion
+# #region net
+lo UNKNOWN
+eth0 UP
+---
+lo DOWN
+# #endregion

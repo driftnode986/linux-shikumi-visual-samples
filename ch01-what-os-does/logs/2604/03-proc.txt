@@ -1,0 +1,20 @@
+# #region size
+-r--r--r-- 1 root root 0 Dec 30 00:27 /proc/uptime
+# #endregion
+# #region read
+292.15 487.97
+295.22 494.01
+# #endregion
+# #region meminfo
+MemTotal:        1993056 kB
+MemFree:          956284 kB
+MemAvailable:    1658484 kB
+# #endregion
+# #region pids
+119
+119
+# #endregion
+# #region mount
+TARGET SOURCE FSTYPE OPTIONS
+/proc  proc   proc   rw,nosuid,nodev,noexec,relatime
+# #endregion

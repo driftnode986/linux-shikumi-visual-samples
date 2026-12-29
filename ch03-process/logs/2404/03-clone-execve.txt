@@ -1,0 +1,12 @@
+# #region prepare
+# #endregion
+# #region run
+1198  execve("/usr/bin/bash", ["bash", "-c", "ls / >/dev/
+1198  clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|
+1198  wait4(-1,  <unfinished ...>
+1199  execve("/usr/bin/ls", ["ls", "/"], 0xaabf54f102c0 /
+1199  exit_group(0)                     = ?
+1199  +++ exited with 0 +++
+1198  <... wait4 resumed>[{WIFEXITED(s) && WEXITSTATUS(s)
+1198  wait4(-1, 0xffffd796d180, WNOHANG, NULL) = -1 ECHIL
+# #endregion

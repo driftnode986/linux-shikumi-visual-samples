@@ -1,0 +1,15 @@
+# #region sudo
+1000
+0
+# #endregion
+# #region setuid
+-rwsr-xr-x 1 root root 335120 Oct  6 22:51 /usr/bin/sudo
+# #endregion
+# #region process
+    PID  RUID  EUID COMMAND
+  19568  1000     0 sudo sleep 300
+  19570  1000     0 sudo sleep 300
+  19571     0     0 sleep 300
+# #endregion
+# #region stop
+# #endregion

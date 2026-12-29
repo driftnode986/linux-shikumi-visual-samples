@@ -1,0 +1,8 @@
+# #region version
+Ubuntu 24.04.5 LTS
+6.8.0-155-generic
+# #endregion
+# #region machine
+2
+ubuntu
+# #endregion

@@ -1,0 +1,14 @@
+# #region terminal
+total 0
+lrwx------ 1 64  0 -> /dev/pts/0
+lrwx------ 1 64  1 -> /dev/pts/0
+lrwx------ 1 64  2 -> /dev/pts/0
+lr-x------ 1 64  3 -> /proc/3509/fd
+# #endregion
+# #region redirect
+total 0
+lrwx------ 1 64  0 -> /dev/pts/0
+l-wx------ 1 64  1 -> /home/ubuntu/linux-lab/ch02/fd.txt
+lrwx------ 1 64  2 -> /dev/pts/0
+lr-x------ 1 64  3 -> /proc/3512/fd
+# #endregion

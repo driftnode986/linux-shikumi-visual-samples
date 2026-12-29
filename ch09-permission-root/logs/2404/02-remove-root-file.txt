@@ -1,0 +1,13 @@
+# #region make
+drwxrwxr-x 2 ubuntu ubuntu 4096 Dec 30 02:11 box
+-rw------- 1 root root 16 Dec 30 02:11 box/root.txt
+# #endregion
+# #region remove
+cat: box/root.txt: Permission denied
+# #endregion
+# #region readonly-dir
+dr-xrwxr-x 2 ubuntu ubuntu 4096 Dec 30 02:11 box
+rm: cannot remove 'box/root.txt': Permission denied
+# #endregion
+# #region cleanup
+# #endregion

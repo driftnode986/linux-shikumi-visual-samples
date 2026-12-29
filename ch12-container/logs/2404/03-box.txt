@@ -1,0 +1,27 @@
+# #region make
+# #endregion
+# #region run
+box
+bin
+dev
+proc
+PID   COMMAND
+    1 sh
+    6 ps
+ lo
+# #endregion
+# #region oom
+Killed
+Terminated
+oom-kill
+Killed process 17406 (tail)
+anon-rss:29952kB
+# #endregion
+# #region kernel
+6.8.0-155-generic
+8c129945-2bd0-4a65-a664-dc553d4ba341
+6.8.0-155-generic
+8c129945-2bd0-4a65-a664-dc553d4ba341
+# #endregion
+# #region cleanup
+# #endregion

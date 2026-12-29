@@ -1,0 +1,23 @@
+# #region open
+3935751059 524288000 big.bin
+# #endregion
+# #region before
+1M-blocks Used Available
+8854 2928 5910
+# #endregion
+# #region remove
+1M-blocks Used Available
+8854 2928 5910
+# #endregion
+# #region lsof
+COMMAND PID FD SIZE/OFF NLINK NAME
+tail 5553 3r 524288000 0 big.bin
+# #endregion
+# #region recover
+/proc/5553/fd/3
+3935751059 524288000 saved.bin
+# #endregion
+# #region kill
+1M-blocks Used Available
+8854 2428 6410
+# #endregion

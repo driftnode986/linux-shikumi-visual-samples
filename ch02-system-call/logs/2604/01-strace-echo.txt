@@ -1,0 +1,17 @@
+# #region prepare
+# #endregion
+# #region run
+hello
+# #endregion
+# #region write
+write(1, "hello\n", 6)                  = 6
+# #endregion
+# #region type
+echo is a shell builtin
+echo is /usr/bin/echo
+echo is /bin/echo
+# #endregion
+# #region builtin
+hello
+write(1, "hello\n", 6)                  = 6
+# #endregion

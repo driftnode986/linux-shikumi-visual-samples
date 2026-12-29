@@ -1,0 +1,30 @@
+# #region place
+Filesystem Type Mounted
+/dev/sda1 ext4 /
+# #endregion
+# #region prepare
+pgpgout 10586299
+Dirty:                 0 kB
+# #endregion
+# #region copy
+
+real	0m0.011s
+user	0m0.000s
+sys	0m0.011s
+pgpgout 10586299
+Dirty:            102400 kB
+# #endregion
+# #region sync
+
+real	0m0.044s
+user	0m0.000s
+sys	0m0.002s
+pgpgout 10688771
+Dirty:                32 kB
+# #endregion
+# #region wait
+Dirty:            102400 kB
+Dirty:                 0 kB
+# #endregion
+# #region cleanup
+# #endregion

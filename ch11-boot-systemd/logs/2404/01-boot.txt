@@ -1,0 +1,24 @@
+# #region kernel-log
+Linux version 6.8.0-155-generic (buildd@bos03-arm6
+Trying to unpack rootfs image as initramfs...
+Run /init as init process
+# #endregion
+# #region pid1
+    PID    PPID COMMAND
+      1       0 systemd
+/usr/lib/systemd/systemd
+# #endregion
+# #region time
+1.778s (kernel)
+3.691s (userspace)
+# #endregion
+# #region parents
+  16299   16296 bash
+  16296   16295 bash
+  16295   16247 sshd
+  16247     801 sshd
+    801       1 sshd
+      1       0 systemd
+# #endregion
+# #region cleanup
+# #endregion

@@ -1,0 +1,17 @@
+# #region id
+1000
+1000
+-rw-r--r-- 1 0 0  1675 Dec 29 22:32 /etc/passwd
+-rw-r----- 1 0 42  823 Dec 29 22:32 /etc/shadow
+# #endregion
+# #region denied
+root:x:0:0:root:/root:/bin/bash
+openat = -1 EACCES (Permission denied)
+cat: /etc/shadow: Permission denied
+# #endregion
+# #region order
+----rw-rw- 1 ubuntu ubuntu 6 Dec 30 02:10 own.txt
+cat: own.txt: Permission denied
+# #endregion
+# #region cleanup
+# #endregion

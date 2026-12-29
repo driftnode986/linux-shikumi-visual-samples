@@ -1,0 +1,22 @@
+# #region number
+262266 -rw-rw-r-- 1 6 Dec 30 01:57 a.txt
+# #endregion
+# #region hard
+262266 -rw-rw-r-- 2 6 Dec 30 01:57 a.txt
+262266 -rw-rw-r-- 2 6 Dec 30 01:57 b.txt
+# #endregion
+# #region symbolic
+262266 -rw-rw-r-- 2 6 Dec 30 01:57 a.txt
+262266 -rw-rw-r-- 2 6 Dec 30 01:57 b.txt
+262267 lrwxrwxrwx 1 5 Dec 30 01:57 s.txt -> a.txt
+# #endregion
+# #region remove
+262266 -rw-rw-r-- 1 6 Dec 30 01:57 b.txt
+262267 lrwxrwxrwx 1 5 Dec 30 01:57 s.txt -> a.txt
+hello
+# #endregion
+# #region broken
+cat: s.txt: No such file or directory
+# #endregion
+# #region cleanup
+# #endregion

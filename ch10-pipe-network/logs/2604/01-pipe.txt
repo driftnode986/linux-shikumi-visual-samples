@@ -1,0 +1,11 @@
+# #region same-pipe
+pipe:[47846]
+pipe:[47846]
+# #endregion
+# #region stop
+# #endregion
+# #region stderr
+ls: cannot access '/none': No such file or directory
+0
+1
+# #endregion

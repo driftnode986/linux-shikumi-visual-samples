@@ -1,0 +1,14 @@
+# #region nowait
+
+real	0m0.007s
+user	0m0.001s
+sys	0m0.004s
+# #endregion
+# #region wait
+
+real	0m1.689s
+user	0m0.001s
+sys	0m0.049s
+# #endregion
+# #region cleanup
+# #endregion

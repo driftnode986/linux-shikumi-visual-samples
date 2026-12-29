@@ -1,0 +1,6 @@
+# #region sticky
+drwxrwxrwt 12 root root 4096 Dec 30 02:20 /tmp
+rm: cannot remove '/tmp/ch09': Operation not permitted
+# #endregion
+# #region cleanup
+# #endregion

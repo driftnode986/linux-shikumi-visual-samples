@@ -1,0 +1,17 @@
+# #region immutable
+----i---------e------- keep.txt
+rm: cannot remove 'keep.txt': Operation not permitted
+# #endregion
+# #region readonly
+touch: cannot touch 'ro/new.txt': Read-only file system
+# #endregion
+# #region port
+nc: Permission denied
+124
+# #endregion
+# #region capability
+CapEff:	0000000000000000
+CapEff:	000001ffffffffff
+# #endregion
+# #region cleanup
+# #endregion

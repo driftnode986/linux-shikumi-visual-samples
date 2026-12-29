@@ -1,0 +1,21 @@
+# #region ps
+    PID    VSZ   RSS COMMAND
+   5379  16464  6280 sleep 9000
+# #endregion
+# #region maps
+b976f2c90000-b976f355c000 r-xp sleep
+b976f356f000-b976f36c0000 r--p sleep
+b976f36c0000-b976f36c6000 rw-p sleep
+b976f4147000-b976f4200000 rw-p [heap]
+e18d5a4d0000-e18d5a679000 r-xp libc.so.6
+e18d5a679000-e18d5a68d000 ---p libc.so.6
+e18d5a68d000-e18d5a690000 r--p libc.so.6
+e18d5a690000-e18d5a692000 rw-p libc.so.6
+ffffeae20000-ffffeae41000 rw-p [stack]
+# #endregion
+# #region pss
+Rss:                6280 kB
+Pss:                2996 kB
+# #endregion
+# #region cleanup
+# #endregion

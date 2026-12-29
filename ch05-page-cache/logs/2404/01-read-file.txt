@@ -1,0 +1,22 @@
+# #region make
+-rw-rw-r-- 1 ubuntu ubuntu 500M Dec 30 01:37 data.bin
+# #endregion
+# #region drop
+3
+# #endregion
+# #region before
+    total        used        free  buff/cache   available
+Mem: 1955         201        1758          65        1753
+Swap    0           0           0
+# #endregion
+# #region read
+    total        used        free  buff/cache   available
+Mem: 1955         203        1259         566        1751
+Swap    0           0           0
+# #endregion
+# #region return
+3
+    total        used        free  buff/cache   available
+Mem: 1955         185        1774          65        1769
+Swap    0           0           0
+# #endregion
